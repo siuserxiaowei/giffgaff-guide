@@ -18,6 +18,12 @@
 
 **最容易踩的坑**：已经有号码的卡，不要在另一个已激活的账号里点激活新卡。这会触发 SIM swap，把号码和余额转到新卡上，旧卡随之失效。
 
+## 提交以后先看账号，再看信号
+
+- 账号里还没有新号码，先保留提交时间和确认邮件。付款状态未明确时，不要为了催激活再付一次。
+- 已经显示新号码，但手机没有服务，先检查这张 SIM 是否已启用。能接收普通短信、只有一个平台不来验证码时，请按平台提示处理。
+- 需要继续检查时，按[所有短信都收不到、只有某个平台收不到](https://getgiffgaff.com/guides/4-signal/)两种情况分别排查。
+
 详细排查：[giffgaff 国内激活](https://getgiffgaff.com/guides/2-activate/)
 
 完整图文版和最新价目见 [getgiffgaff.com](https://getgiffgaff.com/)，下单前通过微信「胡小胡」或 Telegram [@xiaoyuhuai](https://t.me/xiaoyuhuai) 核对库存与价格
