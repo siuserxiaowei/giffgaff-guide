@@ -10,4 +10,4 @@ giffgaff 是英国的手机运营商，用的是 O2 的网络，主打预付费�
 
 详细介绍：[giffgaff 手机卡介绍](https://getgiffgaff.com/guides/0-intro/)
 
-完整图文版和最新价目见 [getgiffgaff.com](https://getgiffgaff.com/)，下单前通过微信「胡小胡」或 Telegram [@xiaoyuhuai](https://t.me/xiaoyuhuai) 核对库存与价格
+完整图文版和最新价目见 [getgiffgaff.com](https://getgiffgaff.com/)，下单前通过 [getgiffgaff.com/contact/](https://getgiffgaff.com/contact/) 核对库存与价格

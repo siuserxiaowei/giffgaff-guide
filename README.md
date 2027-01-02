@@ -5,6 +5,7 @@
 > 本仓库为独立第三方中文教程镜像（由 [getgiffgaff.com](https://getgiffgaff.com/) 维护），**不是** giffgaff Limited 官方网站、官方客服或授权代表。涉及资费、条款、停号与支付规则时，请以 [giffgaff 官方条款与帮助中心](https://www.giffgaff.com/terms) 实时内容为准。`G0` / `G2` 仅是站内库存分类代号，并非官方产品名。
 
 - 完整图文版：[getgiffgaff.com](https://getgiffgaff.com/)
+- 联系与下单确认：[getgiffgaff.com/contact/](https://getgiffgaff.com/contact/)
 - 中文工具中心（免登录、浏览器本地运行）：[getgiffgaff.com/tools/](https://getgiffgaff.com/tools/)
 - English Free Tools Hub (12 Browser-Local Tools): [getgiffgaff.com/en/tools/](https://getgiffgaff.com/en/tools/)
 - 博客与 RSS（政策解读与工具更新）：[getgiffgaff.com/blog/](https://getgiffgaff.com/blog/) · [RSS](https://getgiffgaff.com/blog/feed.xml)
@@ -73,11 +74,6 @@
 - **Zero-Dependency Overseas SIM / 2FA Python Toolkit**：https://github.com/siuserxiaowei/overseas-sim-2fa-toolkit
 
 ---
-
-## 飞书知识库镜像
-
-也可在飞书知识库阅读（需已打开互联网可读分享）：  
-https://vi8r050ecuz.feishu.cn/wiki/LboRwcuWBiVNR4kbXA1cVfa9nhc
 
 ## 许可与安全免责
 

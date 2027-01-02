@@ -27,4 +27,4 @@
 
 详细排查：[giffgaff 国内激活](https://getgiffgaff.com/guides/2-activate/)
 
-完整图文版和最新价目见 [getgiffgaff.com](https://getgiffgaff.com/)，下单前通过微信「胡小胡」或 Telegram [@xiaoyuhuai](https://t.me/xiaoyuhuai) 核对库存与价格
+完整图文版和最新价目见 [getgiffgaff.com](https://getgiffgaff.com/)，下单前通过 [getgiffgaff.com/contact/](https://getgiffgaff.com/contact/) 核对库存与价格
