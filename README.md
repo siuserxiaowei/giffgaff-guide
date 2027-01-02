@@ -54,8 +54,8 @@
 
 ### 国行 iPhone / 安卓 eSIM 与写卡器
 - **eSIM 写卡器选型对比**：https://getgiffgaff.com/guides/esim-writer-choice/
-- **国行 iPhone 与写卡器笔记**：https://getgiffgaff.com/blog/china-iphone-esim-writer/
-- **lpac / EasyLPAC 2026 笔记**：https://getgiffgaff.com/blog/esim-writer-lpac-2026-notes/
+- **国行 iPhone 与写卡器笔记**：https://getgiffgaff.com/guides/china-iphone-overseas-sim-esim-guide/
+- **lpac / EasyLPAC 2026 笔记**：https://getgiffgaff.com/guides/esim-writer-choice/
 
 ---
 
