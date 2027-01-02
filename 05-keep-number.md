@@ -12,4 +12,4 @@
 
 提醒工具：[保号提醒生成器](https://getgiffgaff.com/tools/keep-number-reminder/)　费用试算：[中国漫游费用计算](https://getgiffgaff.com/tools/china-roaming-cost/)　详细规则：[保号和使用](https://getgiffgaff.com/guides/3-usage/)
 
-完整图文版和最新价目见 [getgiffgaff.com](https://getgiffgaff.com/)，下单前通过 [getgiffgaff.com/contact/](https://getgiffgaff.com/contact/) 核对库存与价格
+完整图文版和最新价目见 [getgiffgaff.com](https://getgiffgaff.com/)，下单前通过企业微信（显示名「胡小胡」，入口：[getgiffgaff.com/contact/](https://getgiffgaff.com/contact/)）核对库存与价格
